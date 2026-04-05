@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Sharma",
+    "email": "arjun.sharma@example.com",
+    "phone": "+91-98765-43210",
+    "role": "Frontend Developer",
+    "city": "Hyderabad"
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "phone": "+91-87654-32109",
+    "role": "Backend Developer",
+    "city": "Bangalore"
+  },
+  {
+    "id": 3,
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "phone": "+91-76543-21098",
+    "role": "Full Stack Developer",
+    "city": "Chennai"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Patel",
+    "email": "sneha.patel@example.com",
+    "phone": "+91-65432-10987",
+    "role": "UI/UX Designer",
+    "city": "Mumbai"
+  },
+  {
+    "id": 5,
+    "name": "Kiran Reddy",
+    "email": "kiran.reddy@example.com",
+    "phone": "+91-54321-09876",
+    "role": "DevOps Engineer",
+    "city": "Pune"
+  },
+  {
+    "id": 6,
+    "name": "Divya Menon",
+    "email": "divya.menon@example.com",
+    "phone": "+91-43210-98765",
+    "role": "Data Scientist",
+    "city": "Delhi"
+  }
+]
